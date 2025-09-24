@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{352CFB49-CF6E-496F-A8AA-0B1001177471}|BuscaMinas.csproj|C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352CFB49-CF6E-496F-A8AA-0B1001177471}|BuscaMinas.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352CFB49-CF6E-496F-A8AA-0B1001177471}|BuscaMinas.csproj|c:\\users\\beni\\desktop\\gs\\dam2\\m07 - c#\\buscaminas\\view\\uiboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352CFB49-CF6E-496F-A8AA-0B1001177471}|BuscaMinas.csproj|solutionrelative:view\\uiboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352CFB49-CF6E-496F-A8AA-0B1001177471}|BuscaMinas.csproj|C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\punt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352CFB49-CF6E-496F-A8AA-0B1001177471}|BuscaMinas.csproj|solutionrelative:punt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 225,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Punt.cs",
+              "DocumentMoniker": "C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\Punt.cs",
+              "RelativeDocumentMoniker": "Punt.cs",
+              "ToolTip": "C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\Punt.cs",
+              "RelativeToolTip": "Punt.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T11:33:20.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UIBoard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\View\\UIBoard.xaml.cs",
+              "RelativeDocumentMoniker": "View\\UIBoard.xaml.cs",
+              "ToolTip": "C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\View\\UIBoard.xaml.cs",
+              "RelativeToolTip": "View\\UIBoard.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-30T19:41:43.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\beni\\Desktop\\GS\\DAM2\\m07 - c#\\BuscaMinas\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-21T16:44:01.385Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
